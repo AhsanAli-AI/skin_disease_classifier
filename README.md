@@ -322,25 +322,18 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **Ahsan Ali**
 - GitHub: [@AhsanAli-AI](https://github.com/AhsanAli-AI)
-- Email: [Your Email]
+- Email: [aa6797331@gmail.com]
 
 ---
 
-## 🔗 Resources
 
-- **PyTorch Documentation**: https://pytorch.org/docs/stable/index.html
-- **Streamlit Documentation**: https://docs.streamlit.io/
-- **ResNet Paper**: https://arxiv.org/abs/1512.03385
-- **Transfer Learning**: https://cs231n.github.io/transfer-learning/
-
----
 
 ## 📞 Support
 
 For issues, questions, or suggestions:
 1. Check the [Troubleshooting](#troubleshooting) section
 2. Open an issue on GitHub
-3. Contact: [Your contact information]
+3. Contact: [aa6797331@gmail.com]
 
 ---
 
